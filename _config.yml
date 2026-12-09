@@ -14,7 +14,7 @@ timezone:
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: nicolasgula's blog # the main title
+title: p314d0's blog # the main title
 
 tagline: Offensive Security for Better Security # it will display as the subtitle
 
@@ -23,23 +23,22 @@ description: >- # used by seo meta and the atom feed
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: ""
+url: "https://elp314d0.github.io"
 
 github:
-  username: nicolasjosegula # change to your GitHub username
+  username: Elp314d0 # change to your GitHub username
 
 twitter:
-  username: Nicol4sGul4 # change to your Twitter username
+  username: # change to your Twitter username
 
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: nicolasjosegula
-  email: example@domain.com # change to your email address
+  name: p314d0
+  email: nicolasgula@outlook.com # change to your email address
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com/Nicol4sGul4 # change to your Twitter homepage
-    - https://github.com/nicolasjosegula # change to your GitHub homepage
+    - https://github.com/Elp314d0 # change to your GitHub homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     - https://www.linkedin.com/in/nicolasgula/

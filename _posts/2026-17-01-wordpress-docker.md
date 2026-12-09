@@ -18,11 +18,11 @@ Docker revolutionizes how penetration testers create practice environments. Inst
 ✅ Authorized penetration testing with written permission  
 ✅ Improving your defensive security knowledge  
 
-### ⚠️ If you are not interested in this POST the lab code [is here](https://github.com/nicolasjosegula/VulnpreX).
+### ⚠️ If you are not interested in this POST the lab code [is here](https://github.com/Elp314d0/VulnpreX).
 
 ## Introduction
 
-If you've ever set up a [WordPress lab](https://nicolasjosegula.github.io/secai/posts/build-your-own-wordpress/) the traditional way—installing Ubuntu Server, configuring Apache, MySQL, PHP, downloading WordPress, setting permissions—you know it can take 30-60 minutes and consume significant resources.
+If you've ever set up a [WordPress lab](https://elp314d0.github.io/secai/posts/build-your-own-wordpress/) the traditional way—installing Ubuntu Server, configuring Apache, MySQL, PHP, downloading WordPress, setting permissions—you know it can take 30-60 minutes and consume significant resources.
 
 Docker changes everything!.
 
@@ -650,7 +650,7 @@ apt install git -y
 ![Image](./assets/posts/2026-14-01-build-your-own-wordpress/83.png)
 
 ```
-git clone https://github.com/nicolasjosegula/mail-masta.git
+git clone https://github.com/Elp314d0/mail-masta.git
 ```
 
 ![Image](./assets/posts/2026-14-01-build-your-own-wordpress/84.png)
